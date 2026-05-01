@@ -1,0 +1,2 @@
+2026-05-01 21:53:29,438 - trading_bot - ERROR - API Key or Secret missing. Please set BINANCE_API_KEY and BINANCE_API_SECRET in your .env file.
+2026-05-01 21:53:29,443 - trading_bot - ERROR - Validation Error: BINANCE_API_KEY and BINANCE_API_SECRET must be set in .env
